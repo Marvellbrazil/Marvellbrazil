@@ -116,7 +116,7 @@
 
 ### 🛠️ Tools & Environment
 <p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,figma,git,github,gradle,kali,neovim,postman,powershell,visualstudio,vscode,windows,firebase" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,figma,git,github,gradle,kali,neovim,postman,powershell,visualstudio,vscode,windows,firebase,arch" />
 </p>
 
 ---
